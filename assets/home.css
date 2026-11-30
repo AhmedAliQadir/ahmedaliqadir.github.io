@@ -589,3 +589,16 @@
 .copy-email { background: transparent; font-family: var(--font-mono); }
 
 .btn-pill-sm { white-space: nowrap; }
+
+/* Video — Higgsfield films (hosted on Higgsfield's CDN) */
+.video-group { margin-top: var(--s16); }
+.video-group:first-of-type { margin-top: var(--s12); }
+.video-group-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--s2) var(--s6); margin-bottom: var(--s6); }
+.video-group-head h3 { font-size: var(--h3); margin: 0; }
+.video-group-head p { margin: 0; color: var(--ink-muted); font-size: var(--small); }
+.video-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); gap: var(--s8) var(--s6); align-items: start; }
+.video-tile { margin: 0; }
+.video-tile video { display: block; width: 100%; height: auto; max-height: 78vh; background: var(--ink); border: 1.5px solid var(--ink); border-radius: var(--radius-lg); }
+.video-tile figcaption { margin-top: var(--s3); font-size: var(--small); color: var(--ink-muted); }
+.video-tile figcaption strong { color: var(--ink); }
+.video-meta { display: block; margin-top: var(--s1); font-size: 0.8125rem; letter-spacing: 0.02em; }
