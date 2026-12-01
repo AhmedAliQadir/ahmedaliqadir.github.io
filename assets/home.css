@@ -589,3 +589,16 @@
 .copy-email { background: transparent; font-family: var(--font-mono); }
 
 .btn-pill-sm { white-space: nowrap; }
+
+/* Video — finished films, self-hosted in assets/video */
+.video-wide { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s8) var(--s6); margin-top: var(--s12); }
+.video-tall { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s8) var(--s6); margin-top: var(--s12); align-items: start; }
+.video-tile { margin: 0; }
+.video-tile video { display: block; width: 100%; height: auto; background: var(--ink); border: 1.5px solid var(--ink); border-radius: var(--radius-lg); }
+.video-wide video { aspect-ratio: 16 / 9; }
+.video-tall video { aspect-ratio: 9 / 16; object-fit: cover; }
+.video-tile figcaption { margin-top: var(--s3); font-size: var(--small); color: var(--ink-muted); }
+.video-tile figcaption strong { color: var(--ink); }
+.video-meta { display: block; margin-top: var(--s1); font-size: 0.8125rem; letter-spacing: 0.02em; }
+@media (max-width: 1000px) { .video-tall { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 720px) { .video-wide { grid-template-columns: 1fr; } }
